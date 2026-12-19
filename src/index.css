@@ -1,0 +1,358 @@
+@import "tailwindcss";
+
+@theme {
+  /* Core existing semantic tokens preserved */
+  --color-ruko-primary: #173E3A;
+  --color-ruko-forest: #183B35;
+  --color-ruko-graphite: #202B30;
+  --color-ruko-jade: #558A78;
+  --color-ruko-jade-text: #2F5D4E;
+  --color-ruko-canvas: #F8F4EC;
+  --color-ruko-surface: #FDFCF8;
+  --color-ruko-surface-muted: #EFF2EC;
+  --color-ruko-ink: #202A29;
+  --color-ruko-ink-muted: #535E63;
+  --color-ruko-border: #DCE2DC;
+  --color-ruko-amber: #D99A35;
+  --color-ruko-amber-text: #7B520D;
+  --color-ruko-amber-bg: #FDF7EA;
+  --color-ruko-danger: #C94D4D;
+  --color-ruko-danger-text: #922B2B;
+  --color-ruko-danger-bg: #FCF0F0;
+  --color-ruko-success: #31835E;
+  --color-ruko-success-text: #1E593E;
+  --color-ruko-success-bg: #EFF7F3;
+
+  --font-sans: "Manrope", "Noto Sans Devanagari", "Noto Sans Tamil", system-ui, sans-serif;
+  --font-serif: "DM Serif Display", "Noto Sans Devanagari", "Noto Sans Tamil", Georgia, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  :root {
+    /* 1. PETROL AND FOREST */
+    --ruko-deep-petrol: #173E3A;
+    --ruko-forest-green: #183B35;
+    --ruko-muted-jade: #558A78;
+    --ruko-emerald: #2B7A58;
+    --ruko-sage: #8EB49E;
+    --ruko-seafoam: #D6EDE2;
+
+    /* 2. PURPLE AND LAVENDER */
+    --ruko-royal-purple: #4E347A;
+    --ruko-deep-violet: #36215C;
+    --ruko-plum: #5E2B57;
+    --ruko-lavender: #B5A4E3;
+    --ruko-dusty-lilac: #C8B9DC;
+    --ruko-electric-lilac: #A887F0;
+
+    /* 3. PINK AND MAGENTA */
+    --ruko-dusty-rose: #C46E85;
+    --ruko-blush-pink: #F8DCE4;
+    --ruko-coral-pink: #EC838E;
+    --ruko-rose: #D44F7A;
+    --ruko-magenta: #9E2E6B;
+    --ruko-soft-raspberry: #B84068;
+
+    /* 4. ORANGE AND CORAL */
+    --ruko-burnt-orange: #C45329;
+    --ruko-tangerine: #E57C35;
+    --ruko-apricot: #F3AD78;
+    --ruko-terracotta: #B85A3F;
+    --ruko-peach: #FADBC8;
+    --ruko-muted-coral: #E87A54;
+
+    /* 5. YELLOW AND GOLD */
+    --ruko-mustard: #C68E23;
+    --ruko-honey: #DA9E32;
+    --ruko-champagne: #DFBA74;
+    --ruko-butter-yellow: #F9ECC4;
+    --ruko-warm-gold: #B67B17;
+
+    /* 6. TEAL AND AQUA */
+    --ruko-deep-teal: #0F5257;
+    --ruko-turquoise: #2A9D9E;
+    --ruko-aqua: #74CED0;
+    --ruko-sea-green: #2F7D73;
+    --ruko-muted-cyan: #CBEAE8;
+
+    /* 7. SUPPORTING SHADES */
+    --ruko-midnight-indigo: #1D2448;
+    --ruko-slate: #4A5861;
+    --ruko-warm-cream: #F8F4EC;
+    --ruko-charcoal: #202A29;
+    --ruko-soft-graphite: #535E63;
+    --ruko-ivory: #FDFCF8;
+
+    /* Multi-stop Brand Gradients */
+    --grad-petrol-emerald: linear-gradient(135deg, #173E3A 0%, #2F6E61 52%, #2B7A58 100%);
+    --grad-purple-rose: linear-gradient(135deg, #4E347A 0%, #8763C4 54%, #C46E85 100%);
+    --grad-orange-champagne: linear-gradient(135deg, #C45329 0%, #E57C35 55%, #DFBA74 100%);
+    --grad-teal-aqua: linear-gradient(135deg, #0F5257 0%, #2A9D9E 55%, #5ABBC0 100%);
+    --grad-plum-coral: linear-gradient(135deg, #5E2B57 0%, #9E2E6B 52%, #E87A54 100%);
+    --grad-forest-cream: linear-gradient(135deg, #D6EDE2 0%, #EEF4EE 52%, #F8F4EC 100%);
+    --grad-indigo-rose: linear-gradient(135deg, #1D2448 0%, #4E347A 55%, #C46E85 100%);
+
+    /* Coloured Shadows */
+    --shadow-petrol: 0 14px 32px -12px rgba(23, 62, 58, 0.22);
+    --shadow-purple: 0 14px 32px -12px rgba(78, 52, 122, 0.24);
+    --shadow-teal: 0 14px 32px -12px rgba(15, 82, 87, 0.22);
+    --shadow-coral: 0 14px 32px -12px rgba(196, 83, 41, 0.22);
+    --shadow-forest: 0 14px 32px -12px rgba(43, 122, 88, 0.20);
+    --shadow-indigo: 0 14px 32px -12px rgba(29, 36, 72, 0.22);
+
+    /* Radii & Motion */
+    --ruko-radius-sm: 0.5rem;
+    --ruko-radius-md: 0.75rem;
+    --ruko-radius-lg: 1rem;
+    --ruko-ease: cubic-bezier(0.16, 1, 0.3, 1);
+
+    /* Active Page Theme Defaults (Landing) */
+    --theme-accent: var(--ruko-deep-petrol);
+    --theme-accent-2: var(--ruko-muted-jade);
+    --theme-grad: var(--grad-petrol-emerald);
+    --theme-shadow: var(--shadow-petrol);
+    --theme-wash: radial-gradient(circle at 12% 8%, rgba(85, 138, 120, 0.14), transparent 46%),
+      radial-gradient(circle at 88% 12%, rgba(181, 164, 227, 0.16), transparent 44%),
+      radial-gradient(circle at 75% 84%, rgba(232, 122, 84, 0.10), transparent 46%);
+  }
+
+  [data-page-theme="checker"] {
+    --theme-accent: var(--ruko-deep-teal);
+    --theme-accent-2: var(--ruko-turquoise);
+    --theme-grad: var(--grad-teal-aqua);
+    --theme-shadow: var(--shadow-teal);
+    --theme-wash: radial-gradient(circle at 10% 10%, rgba(116, 206, 208, 0.18), transparent 45%),
+      radial-gradient(circle at 88% 15%, rgba(181, 164, 227, 0.16), transparent 42%),
+      radial-gradient(circle at 50% 95%, rgba(250, 219, 200, 0.26), transparent 50%);
+  }
+
+  [data-page-theme="analysis"] {
+    --theme-accent: var(--ruko-royal-purple);
+    --theme-accent-2: var(--ruko-deep-violet);
+    --theme-grad: var(--grad-purple-rose);
+    --theme-shadow: var(--shadow-purple);
+    --theme-wash: radial-gradient(circle at 14% 8%, rgba(78, 52, 122, 0.13), transparent 45%),
+      radial-gradient(circle at 86% 18%, rgba(181, 164, 227, 0.22), transparent 46%),
+      radial-gradient(circle at 75% 88%, rgba(196, 110, 133, 0.10), transparent 48%);
+  }
+
+  [data-page-theme="assessment"] {
+    --theme-accent: var(--ruko-burnt-orange);
+    --theme-accent-2: var(--ruko-mustard);
+    --theme-grad: var(--grad-orange-champagne);
+    --theme-shadow: var(--shadow-coral);
+    --theme-wash: radial-gradient(circle at 15% 10%, rgba(232, 122, 84, 0.15), transparent 45%),
+      radial-gradient(circle at 88% 16%, rgba(248, 220, 228, 0.42), transparent 45%),
+      radial-gradient(circle at 60% 92%, rgba(249, 236, 196, 0.45), transparent 48%);
+  }
+
+  [data-page-theme="guidance"] {
+    --theme-accent: var(--ruko-forest-green);
+    --theme-accent-2: var(--ruko-emerald);
+    --theme-grad: var(--grad-petrol-emerald);
+    --theme-shadow: var(--shadow-forest);
+    --theme-wash: radial-gradient(circle at 12% 10%, rgba(43, 122, 88, 0.14), transparent 46%),
+      radial-gradient(circle at 88% 14%, rgba(214, 237, 226, 0.55), transparent 44%),
+      radial-gradient(circle at 72% 90%, rgba(223, 186, 116, 0.20), transparent 46%);
+  }
+
+  [data-page-theme="research"] {
+    --theme-accent: var(--ruko-midnight-indigo);
+    --theme-accent-2: var(--ruko-dusty-rose);
+    --theme-grad: var(--grad-indigo-rose);
+    --theme-shadow: var(--shadow-indigo);
+    --theme-wash: radial-gradient(circle at 12% 10%, rgba(29, 36, 72, 0.10), transparent 46%),
+      radial-gradient(circle at 85% 16%, rgba(200, 185, 220, 0.26), transparent 46%),
+      radial-gradient(circle at 68% 92%, rgba(196, 110, 133, 0.12), transparent 48%);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--ruko-warm-cream);
+    color: var(--ruko-charcoal);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .font-editorial {
+    font-family: var(--font-serif);
+  }
+
+  .font-mono-tabular {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ruko-royal-purple);
+    outline-offset: 2px;
+  }
+}
+
+/* Reusable Design-System Surfaces, Borders, Headings & Shadows */
+.ruko-page-wash {
+  background-image: var(--theme-wash);
+}
+
+.ruko-glass {
+  background: rgba(253, 252, 248, 0.80);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.ruko-glass-dark {
+  background: rgba(23, 62, 58, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.ruko-border-grad-petrol {
+  border: 1.5px solid transparent;
+  background-image: linear-gradient(#FDFCF8, #FDFCF8),
+    linear-gradient(135deg, #173E3A, #558A78, #B5A4E3, #E87A54);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+}
+
+.ruko-border-grad-purple {
+  border: 1.5px solid transparent;
+  background-image: linear-gradient(#FDFCF8, #FDFCF8),
+    linear-gradient(135deg, #4E347A, #B5A4E3, #C46E85);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+}
+
+.ruko-border-grad-teal {
+  border: 1.5px solid transparent;
+  background-image: linear-gradient(#FDFCF8, #FDFCF8),
+    linear-gradient(135deg, #0F5257, #2A9D9E, #B5A4E3);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+}
+
+.ruko-border-grad-coral {
+  border: 1.5px solid transparent;
+  background-image: linear-gradient(#FDFCF8, #FDFCF8),
+    linear-gradient(135deg, #C45329, #E87A54, #DFBA74);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+}
+
+.ruko-border-grad-emerald {
+  border: 1.5px solid transparent;
+  background-image: linear-gradient(#FDFCF8, #FDFCF8),
+    linear-gradient(135deg, #183B35, #2B7A58, #DFBA74);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+}
+
+.ruko-border-grad-indigo {
+  border: 1.5px solid transparent;
+  background-image: linear-gradient(#FDFCF8, #FDFCF8),
+    linear-gradient(135deg, #1D2448, #4E347A, #C46E85);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+}
+
+.ruko-text-grad-petrol {
+  background: linear-gradient(125deg, #173E3A 0%, #2B7A58 55%, #4E347A 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.ruko-text-grad-teal {
+  background: linear-gradient(125deg, #0F5257 0%, #1F7A7C 58%, #4E347A 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.ruko-text-grad-purple {
+  background: linear-gradient(125deg, #36215C 0%, #5E2B57 58%, #9E2E6B 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.ruko-text-grad-coral {
+  background: linear-gradient(125deg, #9C3A19 0%, #C45329 52%, #B67B17 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.ruko-text-grad-forest {
+  background: linear-gradient(125deg, #173E3A 0%, #2B7A58 60%, #8A6014 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.ruko-text-grad-indigo {
+  background: linear-gradient(125deg, #1D2448 0%, #4E347A 58%, #9E2E6B 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.ruko-shadow-petrol {
+  box-shadow: var(--shadow-petrol);
+}
+.ruko-shadow-purple {
+  box-shadow: var(--shadow-purple);
+}
+.ruko-shadow-teal {
+  box-shadow: var(--shadow-teal);
+}
+.ruko-shadow-coral {
+  box-shadow: var(--shadow-coral);
+}
+.ruko-shadow-forest {
+  box-shadow: var(--shadow-forest);
+}
+.ruko-shadow-indigo {
+  box-shadow: var(--shadow-indigo);
+}
+
+@keyframes rukoFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes rukoShimmer {
+  0% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 0.95;
+  }
+  100% {
+    opacity: 0.55;
+  }
+}
+
+.ruko-enter {
+  animation: rukoFadeIn 180ms var(--ruko-ease) both;
+}
+
+.ruko-skeleton {
+  animation: rukoShimmer 1.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .ruko-enter,
+  .ruko-skeleton {
+    animation: none;
+  }
+}

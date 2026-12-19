@@ -1,0 +1,45 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fav-body" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#173E3A" />
+      <stop offset="50%" stop-color="#1F4E48" />
+      <stop offset="100%" stop-color="#4E347A" />
+    </linearGradient>
+    <linearGradient id="fav-outer" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E9CD91" />
+      <stop offset="40%" stop-color="#558A78" />
+      <stop offset="75%" stop-color="#B5A4E3" />
+      <stop offset="100%" stop-color="#E87A54" />
+    </linearGradient>
+    <linearGradient id="fav-left" x1="21" y1="21" x2="28" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF6DF" />
+      <stop offset="100%" stop-color="#D3A557" />
+    </linearGradient>
+    <linearGradient id="fav-right" x1="35" y1="21" x2="43" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F29B74" />
+      <stop offset="100%" stop-color="#C9647C" />
+    </linearGradient>
+  </defs>
+  <path
+    d="M32 3.2C42.4 3.2 51.1 5.9 56.5 9.3C58.1 10.3 59 12 59 13.9V31.4C59 45.4 47.4 55.9 33.9 60.9C32.7 61.3 31.3 61.3 30.1 60.9C16.6 55.9 5 45.4 5 31.4V13.9C5 12 5.9 10.3 7.5 9.3C12.9 5.9 21.6 3.2 32 3.2Z"
+    stroke="#173E3A"
+    stroke-opacity="0.9"
+    stroke-width="2"
+  />
+  <path
+    d="M32 5C41.8 5 50 7.5 55 10.7C56.3 11.5 57 12.9 57 14.5V31.4C57 44.3 46.2 54.1 33.4 58.9C32.5 59.2 31.5 59.2 30.6 58.9C17.8 54.1 7 44.3 7 31.4V14.5C7 12.9 7.7 11.5 9 10.7C14 7.5 22.2 5 32 5Z"
+    fill="url(#fav-body)"
+    stroke="url(#fav-outer)"
+    stroke-width="2.4"
+  />
+  <path
+    d="M32 9.4C40 9.4 47 11.4 51.2 14C51.9 14.5 52.3 15.3 52.3 16.2V31C52.3 41.2 43.6 49.2 32.8 53.5C32.3 53.7 31.7 53.7 31.2 53.5C20.4 49.2 11.7 41.2 11.7 31V16.2C11.7 15.3 12.1 14.5 12.8 14C17 11.4 24 9.4 32 9.4Z"
+    stroke="#E9CD91"
+    stroke-opacity="0.72"
+    stroke-width="1.1"
+  />
+  <circle cx="32" cy="16.4" r="2.4" fill="#E9CD91" />
+  <rect x="21.8" y="21.6" width="7.8" height="19.6" rx="3.9" fill="url(#fav-left)" />
+  <rect x="34.4" y="21.6" width="7.8" height="19.6" rx="3.9" fill="url(#fav-right)" />
+  <path d="M21 44.8C24.5 48.2 39.5 48.2 43 44.8" stroke="#7EC2AA" stroke-width="2.4" stroke-linecap="round" />
+</svg>

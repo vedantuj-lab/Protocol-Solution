@@ -1,0 +1,6 @@
+{
+  "name": "RUKO – Your Second Opinion Against Scams",
+  "description": "Pause the Pressure. Understand the Risk. Act Safely. AI-assisted social-engineering detection, situation assessment, and digital safety guidance for India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
